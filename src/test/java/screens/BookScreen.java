@@ -19,9 +19,9 @@ public class BookScreen {
 	
 	By viewslot = By.xpath("//a[contains(@href,'id=D002')]");
 	
-	By pickadate= By.xpath("//button[@data-date='2026-11-17']");
+	By pickadate= By.xpath("//button[@data-testid='date-0']");
 	
-	By picktime= By.xpath("//button[@data-time='09:00']");
+	By picktime= By.xpath("//button[@data-time='09:30']");
 	
 	By bookthisslot=By.id("book-slot");
 	
